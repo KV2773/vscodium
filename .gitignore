@@ -6,7 +6,7 @@ releases/*
 *.backup-*
 
 # Build directories
-scripts/vscodium-servers/
+
 
 # System files
 .DS_Store
